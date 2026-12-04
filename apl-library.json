@@ -1,0 +1,20 @@
+{
+  "name": "pymatgen_io_validation",
+  "package": "pymatgen-io-validation",
+  "version": "1.0.0",
+  "title": "مكتبة pymatgen_io_validation — مكتبة pymatgen للغة APL للغة APL",
+  "description": "مكتبة pymatgen للغة APL. كلمات عربية للغة APL تلف حزمة pymatgen.",
+  "entry": "pymatgen_io_validation_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pymatgen-io-validation"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pymatgen_io_validation"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pymatgen_io_validation"
+}
